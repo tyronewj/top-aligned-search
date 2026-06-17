@@ -1,0 +1,10 @@
+{
+  "id": "top-aligned-search",
+  "name": "Top Aligned Search",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Search within the active note and align each next match's line to the top of the editor.",
+  "author": "Sean local",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
