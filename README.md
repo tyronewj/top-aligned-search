@@ -65,6 +65,8 @@ Use these controls:
 
 When jumping to a result, the matched line is moved to the top of the editor viewport.
 
+![image-20260617122650889](./image-20260617122650889.png)
+
 ## Notes
 
 - The plugin works on the active Markdown editor.
